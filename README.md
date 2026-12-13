@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/akshayasasikumar20/leetcode-problems/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/akshayasasikumar20/leetcode-problems/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/akshayasasikumar20/leetcode-problems/tree/master/0290-word-pattern) |
+| [0771-jewels-and-stones](https://github.com/akshayasasikumar20/leetcode-problems/tree/master/0771-jewels-and-stones) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -38,4 +39,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/akshayasasikumar20/leetcode-problems/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/akshayasasikumar20/leetcode-problems/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/akshayasasikumar20/leetcode-problems/tree/master/0290-word-pattern) |
+| [0771-jewels-and-stones](https://github.com/akshayasasikumar20/leetcode-problems/tree/master/0771-jewels-and-stones) |
 <!---LeetCode Topics End-->
