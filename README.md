@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/akshayasasikumar20/leetcode-problems/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/akshayasasikumar20/leetcode-problems/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/akshayasasikumar20/leetcode-problems/tree/master/0205-isomorphic-strings) |
+| [0290-word-pattern](https://github.com/akshayasasikumar20/leetcode-problems/tree/master/0290-word-pattern) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -32,4 +33,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/akshayasasikumar20/leetcode-problems/tree/master/0205-isomorphic-strings) |
+| [0290-word-pattern](https://github.com/akshayasasikumar20/leetcode-problems/tree/master/0290-word-pattern) |
 <!---LeetCode Topics End-->
